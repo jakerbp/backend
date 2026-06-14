@@ -1,4 +1,4 @@
-name = "openstrap-backend"
+name = "backend"
 compatibility_date = "2024-04-01"
 
 main = "src/index.ts"
