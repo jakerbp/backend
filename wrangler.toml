@@ -6,7 +6,7 @@ main = "src/index.ts"
 [[d1_databases]]
 binding = "DB"
 database_name = "openstrap-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "e3323b42-d7a8-4751-a46a-53fda0c82670"
 
 [[r2_buckets]]
 binding = "RAW_BUCKET"
